@@ -6,7 +6,7 @@ class: post-template
 subclass: post
 author: yetcargo
 title: Proceso Creación de Orden
-tags: TRANSPORTES MX
+tags: TUTORIAL
 date: '2026-12-08T11:38:36-06:00'
 cover: /assets/images/cómo-subir-una-orden.png
 ---
