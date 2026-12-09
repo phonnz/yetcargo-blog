@@ -41,11 +41,8 @@ Contar con capacidad de respuesta no significa mantener unidades sin operar ni c
 Para ello, existen algunas prácticas que pueden fortalecer la planeación logística:
 
 1. Diversificar las alternativas de transporte. Identificar proveedores y unidades que puedan atender diferentes rutas, capacidades y requerimientos operativos.
-
 2. Validar antes de contratar. Revisar documentación, permisos, seguros y características de las unidades ayuda a evitar decisiones improvisadas cuando el tiempo es limitado.
-
 3. Conocer el estado de los embarques. Contar con información sobre el avance del traslado permite identificar posibles desviaciones y tomar decisiones oportunas.
-
 4. Establecer protocolos de contingencia. Definir responsables, canales de comunicación y alternativas de atención facilita la coordinación cuando una operación cambia de lo previsto.
 
 Estas medidas no eliminan los imprevistos, pero permiten que las empresas estén mejor preparadas para responder ante ellos.
@@ -57,8 +54,6 @@ La eficiencia de una operación no depende únicamente de conseguir una buena ta
 En un sector donde la disponibilidad de transporte puede variar según la ruta, el tipo de unidad y las condiciones operativas, tener opciones puede marcar una diferencia importante.
 
 Porque una operación bien planeada no es aquella en la que nunca ocurre un imprevisto, sino aquella que contempla cómo responder cuando sucede.
-
-
 
 **Fuentes de consulta**
 
