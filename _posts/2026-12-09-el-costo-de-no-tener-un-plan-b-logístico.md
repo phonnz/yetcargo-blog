@@ -8,7 +8,7 @@ author: yetcargo
 title: El costo de no tener un plan B logístico
 tags: TRANSPORTES MX
 date: '2026-12-09T18:53:23+01:00'
-cover: /assets/images/el-costo-de-no-tener-un-plan-b-logístico.png
+cover: /assets/images/el-costo-de-no-tener-un-plan-b-logístico.jpg
 ---
 Una unidad que no llega, una ruta interrumpida o un transportista sin disponibilidad pueden desencadenar un problema mucho mayor que un simple retraso. La diferencia está en las alternativas que existen para responder. 
 
