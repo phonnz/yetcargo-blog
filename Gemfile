@@ -13,4 +13,7 @@ gem "jekyll-feed", "~> 0.17"
 # `jekyll serve` needs webrick, which is no longer bundled with Ruby.
 gem "webrick", "~> 1.8"
 
+# Required by liquid 4.x; no longer a default gem on Ruby 3.4.
+gem "bigdecimal"
+
 gem "rake", "~> 13.0"
