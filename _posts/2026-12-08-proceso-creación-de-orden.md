@@ -8,7 +8,7 @@ author: yetcargo
 title: Proceso Creación de Orden
 tags: TUTORIAL
 date: '2026-12-08T11:38:36-06:00'
-cover: /assets/images/cómo-subir-una-orden.png
+cover: /assets/images/cómo-subir-una-orden-1-.png
 ---
 A continuación te explicamos cómo puedes crear una orden.
 
