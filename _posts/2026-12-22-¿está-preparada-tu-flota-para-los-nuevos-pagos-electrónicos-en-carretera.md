@@ -8,7 +8,7 @@ author: yetcargo
 title: ¿Está preparada tu flota para los nuevos pagos electrónicos en carretera?
 tags: TRANSPORTES MX
 date: '2026-12-22T11:54:34-06:00'
-cover: /assets/images/transición-hacia-pagos-electrónicos.png
+cover: /assets/images/transición-hacia-pagos-electrónicos-1-.png
 ---
 **Pagos electrónicos en casetas y gasolineras: qué cambia el 18 de diciembre de 2026 y cómo preparar tu flota para 2027**
 
