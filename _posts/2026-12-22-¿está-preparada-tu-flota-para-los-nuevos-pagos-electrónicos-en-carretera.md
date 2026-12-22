@@ -10,7 +10,7 @@ tags: TRANSPORTES MX
 date: '2026-12-22T11:54:34-06:00'
 cover: /assets/images/transición-hacia-pagos-electrónicos.png
 ---
-**Pagos electrónicos en casetas y gasolineras: qué cambia este 18 de diciembre de 2026 y cómo preparar tu flota para 2027**
+**Pagos electrónicos en casetas y gasolineras: qué cambia el 18 de diciembre de 2026 y cómo preparar tu flota para 2027**
 
 Guía práctica para microempresas y pequeñas flotas de autotransporte sobre viáticos, telepeaje y conciliación fiscal ante la Ley de Economía Digital.
 
